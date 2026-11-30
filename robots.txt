@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://rayrayeee262626.github.io/tanka-navi/sitemap.xml
